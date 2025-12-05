@@ -1,0 +1,61 @@
+# ---------------------------------------
+# Node Modules (Backend + Frontend)
+# ---------------------------------------
+node_modules/
+ai-backend/node_modules/
+frontend/node_modules/
+
+# ---------------------------------------
+# Environment Files (VERY IMPORTANT)
+# ---------------------------------------
+.env
+*.env
+ai-backend/.env
+frontend/.env
+
+# ---------------------------------------
+# Python Virtual Environment (your venv)
+# ---------------------------------------
+venv/
+ai-backend/venv/
+
+# ---------------------------------------
+# Build / Dist files
+# ---------------------------------------
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# ---------------------------------------
+# Logs
+# ---------------------------------------
+logs/
+*.log
+
+# ---------------------------------------
+# OS/System files
+# ---------------------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------
+# Cache & Temp Files
+# ---------------------------------------
+*.cache
+*.tmp
+frontend/.vite/
+frontend/.eslintcache
+
+# ---------------------------------------
+# Large model files (OPTIONAL)
+# If you don't want to push AI model weights to GitHub
+# ---------------------------------------
+models/*.gguf
+ai-backend/models/*.gguf
+
+# ---------------------------------------
+# Optional: Ignore lock files (if you want)
+# ---------------------------------------
+# package-lock.json
+# yarn.lock

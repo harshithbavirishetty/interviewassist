@@ -1,0 +1,21 @@
+{
+  "name": "ai-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "gpt4all": "^4.0.0",
+    "pdf-parse": "^1.1.1",
+    "uuid": "^13.0.0"
+  }
+}
